@@ -1,0 +1,29 @@
+body {
+  background-color: #ffe6f0;
+  font-family: Arial, sans-serif;
+  color: #4a004a;
+  padding: 30px;
+}
+
+h1 {
+  color: #cc0066;
+}
+
+input, button {
+  padding: 8px;
+  margin: 5px 0;
+}
+
+button {
+  background-color: #ff99cc;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff66b2;
+}
+
+li {
+  margin: 10px 0;
+}
